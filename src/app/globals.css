@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #e4e4e7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Аккуратный скролл внутри панелей (WebKit + Firefox) */
+.scrollbar-styled {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(63 63 70) rgb(24 24 27);
+  scrollbar-gutter: stable;
+}
+
+.scrollbar-styled::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.scrollbar-styled::-webkit-scrollbar-track {
+  margin: 4px 0;
+  background: rgb(24 24 27);
+  border-radius: 9999px;
+}
+
+.scrollbar-styled::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgb(82 82 91), rgb(63 63 70));
+  border-radius: 9999px;
+  border: 2px solid rgb(24 24 27);
+}
+
+.scrollbar-styled::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgb(113 113 122), rgb(82 82 91));
+}

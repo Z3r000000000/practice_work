@@ -1,0 +1,10 @@
+{
+  "fullName": "CindyNight",
+  "role": "2D Artist & Designer",
+  "bio": "Студент, занимаюсь 2D цифровым искусством и дизайном. Разрабатываю графику для игровых проектов и занимаюсь программированием.",
+  "skills": ["C++", "C#", "JavaScript", "Python", "React", "Next.js"],
+  "contacts": {
+    "email": "ivan@example.com",
+    "github": "https://github.com/your-username"
+  }
+}
